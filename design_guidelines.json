@@ -1,0 +1,149 @@
+{
+  "design_system": {
+    "name": "Strict Brutalist Archive",
+    "description": "A high-contrast, raw, and functional design system inspired by brutalist architecture and archival aesthetics. No gradients, no blur, no softness.",
+    "theme_strategy": "light-dominant-monochrome",
+    "typography": {
+      "font_family": {
+        "heading": "Space Grotesk, sans-serif",
+        "body": "Space Mono, monospace",
+        "mono": "Space Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-6xl font-bold uppercase tracking-tighter leading-none",
+        "h2": "text-4xl font-bold uppercase tracking-tight",
+        "h3": "text-2xl font-bold uppercase tracking-tight",
+        "body": "text-base font-normal leading-relaxed",
+        "caption": "text-xs font-bold uppercase tracking-widest"
+      },
+      "rules": [
+        "All headings must be UPPERCASE.",
+        "All metadata (dates, tags, confidence) must use the Mono font.",
+        "Use 'tracking-tighter' for large headings to create density."
+      ]
+    },
+    "colors": {
+      "palette": {
+        "background": "#FFFFFF",
+        "foreground": "#000000",
+        "card": "#FFFFFF",
+        "card_foreground": "#000000",
+        "popover": "#FFFFFF",
+        "popover_foreground": "#000000",
+        "primary": "#000000",
+        "primary_foreground": "#FFFFFF",
+        "secondary": "#FFFFFF",
+        "secondary_foreground": "#000000",
+        "muted": "#F0F0F0",
+        "muted_foreground": "#000000",
+        "accent": "#000000",
+        "accent_foreground": "#FFFFFF",
+        "destructive": "#000000",
+        "destructive_foreground": "#FFFFFF",
+        "border": "#000000",
+        "input": "#FFFFFF",
+        "ring": "#000000"
+      },
+      "usage": [
+        "Backgrounds are strictly WHITE (#FFFFFF).",
+        "Text and Borders are strictly BLACK (#000000).",
+        "No grays for text. Use pure black.",
+        "Inverted colors (Black bg, White text) used ONLY for primary actions (Buttons) or active states."
+      ]
+    },
+    "spacing": {
+      "scale": "tailored-for-density",
+      "container_padding": "p-8 md:p-12",
+      "element_gap": "gap-6",
+      "rules": [
+        "Use generous padding inside bordered containers (min p-6).",
+        "Margins between sections should be large (my-20)."
+      ]
+    },
+    "borders": {
+      "width": "border-2",
+      "radius": "rounded-none",
+      "style": "solid",
+      "color": "border-black",
+      "rules": [
+        "ALL interactive elements must have a visible 2px border.",
+        "Border radius must be 0px everywhere. No exceptions."
+      ]
+    },
+    "shadows": {
+      "default": "shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]",
+      "hover": "shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]",
+      "active": "shadow-[0px_0px_0px_0px_rgba(0,0,0,1)] translate-x-[4px] translate-y-[4px]",
+      "rules": [
+        "Shadows must be hard (no blur).",
+        "Shadows must be pure black.",
+        "On click (active), the element should move to cover the shadow (tactile feel)."
+      ]
+    },
+    "layout": {
+      "grid_strategy": "bento-brutalist",
+      "rules": [
+        "Use CSS Grid for everything.",
+        "Draw borders between grid items to create a 'spreadsheet' or 'blueprint' look.",
+        "Avoid floating elements. Anchor everything to the grid."
+      ]
+    }
+  },
+  "components": {
+    "Button": {
+      "base_style": "bg-white text-black border-2 border-black font-mono font-bold uppercase tracking-wider px-8 py-4 hover:bg-black hover:text-white transition-all duration-75 active:translate-x-1 active:translate-y-1 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] active:shadow-none rounded-none",
+      "variants": {
+        "primary": "bg-black text-white hover:bg-white hover:text-black",
+        "outline": "bg-transparent"
+      }
+    },
+    "Input": {
+      "base_style": "bg-white border-2 border-black text-black font-mono placeholder:text-black/50 h-14 px-4 rounded-none focus:ring-0 focus:border-black focus:shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-all"
+    },
+    "Card": {
+      "base_style": "bg-white border-2 border-black p-6 shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] rounded-none"
+    },
+    "Badge": {
+      "base_style": "border-2 border-black bg-white text-black px-3 py-1 font-mono text-xs font-bold uppercase rounded-none"
+    }
+  },
+  "assets": {
+    "images": [
+      {
+        "category": "hero_background",
+        "url": "https://images.unsplash.com/photo-1657978681629-3a71f858ea51?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwxfHxicnV0YWxpc3QlMjBhcmNoaXRlY3R1cmUlMjBjb25jcmV0ZXxlbnwwfHx8YmxhY2tfYW5kX3doaXRlfDE3Njg3OTAwMDN8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Concrete brutalist architecture for login/hero side panel."
+      },
+      {
+        "category": "archive_metaphor",
+        "url": "https://images.unsplash.com/photo-1609753833670-9c6e07b52084?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwzfHxyZXRybyUyMHRlY2hub2xvZ3klMjBhcmNoaXZlJTIwdGFwZXN8ZW58MHx8fGJsYWNrX2FuZF93aGl0ZXwxNzY4NzkwMDA1fDA&ixlib=rb-4.1.0&q=85",
+        "description": "VHS tape for 'Saved Links' or empty state."
+      },
+      {
+        "category": "texture_overlay",
+        "url": "https://images.unsplash.com/photo-1597524115557-3b88520704c2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGdydW5nZSUyMHRleHR1cmUlMjBibGFjayUyMGFuZCUyMHdoaXRlfGVufDB8fHxibGFja19hbmRfd2hpdGV8MTc2ODc5MDAwN3ww&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract grunge texture for subtle noise overlay (optional)."
+      }
+    ],
+    "icons": "Use 'lucide-react' with stroke-width={2} or {3}. Icons should look heavy and mechanical."
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL FONTS: Add '@fontsource/space-grotesk' and '@fontsource/space-mono' to package.json immediately.",
+    "2. OVERRIDE CSS VARIABLES: In 'src/index.css', replace all HSL values with 0 0% 100% (white) or 0 0% 0% (black). Do not use the default shadcn grays.",
+    "3. FORCE RADIUS 0: In 'tailwind.config.js', set theme.extend.borderRadius to 0 for all keys (lg, md, sm, DEFAULT).",
+    "4. BORDER WIDTH: Set default border width to 2px in tailwind config or global css.",
+    "5. NO TOASTS: Use a custom 'Alert Box' component that looks like a system error message (border-2 border-black, hard shadow) instead of soft toasts.",
+    "6. DATA-TESTID: Every button, input, and card MUST have a data-testid attribute (e.g., 'analyze-btn', 'url-input').",
+    "7. LAYOUT: The Dashboard should look like a grid of index cards. Use 'grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8'.",
+    "8. SEARCH BAR: Make it massive. 'h-16 text-xl border-4'. It is the central tool.",
+    "9. TAGS: Display tags as physical labels (white bg, black border, small text).",
+    "10. CONFIDENCE SCORE: Display as a progress bar with a thick black border and solid black fill (no rounded corners)."
+  ],
+  "universal_guidelines": [
+    "Do not use gradients.",
+    "Do not use opacity/transparency (except for modal backdrops, which should be a pixelated pattern or solid color if possible, but simple black/50 is acceptable if needed).",
+    "Do not use 'Inter' font.",
+    "Do not use rounded corners.",
+    "Every interaction must feel 'heavy' and 'mechanical'."
+  ]
+}
