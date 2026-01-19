@@ -1,34 +1,50 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+/* Brutalist App Styles */
+
+.brutalist-shadow {
+  box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 1);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+.brutalist-shadow-hover:hover {
+  box-shadow: 6px 6px 0px 0px rgba(0, 0, 0, 1);
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+.brutalist-shadow-active:active {
+  box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 1);
+  transform: translate(4px, 4px);
 }
 
-.App-link {
-    color: #61dafb;
+.brutalist-button {
+  @apply bg-white text-black border-2 border-black font-mono font-bold uppercase tracking-wider px-8 py-4 transition-all duration-75;
+  box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 1);
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+.brutalist-button:hover {
+  @apply bg-black text-white;
+  box-shadow: 6px 6px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.brutalist-button:active {
+  box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 1);
+  transform: translate(4px, 4px);
+}
+
+.brutalist-button-primary {
+  @apply bg-black text-white;
+}
+
+.brutalist-button-primary:hover {
+  @apply bg-white text-black;
+}
+
+.brutalist-input {
+  @apply bg-white border-2 border-black text-black font-mono placeholder:text-black/50 h-14 px-4 focus:outline-none transition-all;
+}
+
+.brutalist-input:focus {
+  box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.brutalist-card {
+  @apply bg-white border-2 border-black p-6;
+  box-shadow: 8px 8px 0px 0px rgba(0, 0, 0, 1);
 }
